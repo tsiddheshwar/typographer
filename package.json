@@ -1,0 +1,39 @@
+{
+  "name": "typographer",
+  "version": "0.1.0",
+  "description": "Theme-aware frontend typography utilities for color, size, and text arrangement.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "typography",
+    "theme",
+    "css",
+    "text",
+    "frontend"
+  ],
+  "devDependencies": {
+    "tsup": "^8.2.4",
+    "typescript": "^5.6.2",
+    "vitest": "^2.1.1",
+    "jsdom": "^25.0.1"
+  }
+}
